@@ -1,8 +1,18 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/mail-auth-check` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-26
+
+### Added
+
+- `SenderProfile` takes `bulk`, `false` by default: a sender that mails in bulk, a newsletter for one, fails
+  (`dkim.no-selector`) when it expects no DKIM selector, since large mailbox providers require a DKIM signature of bulk
+  mail. Other senders keep the warning.
 
 ## 0.1.0-alpha - 2026-11-24
 
